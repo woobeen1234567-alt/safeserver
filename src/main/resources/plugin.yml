@@ -1,0 +1,5 @@
+name: SafeServer
+version: 1.0.0
+main: kr.safeserver.SafeServer
+api-version: "26.4"
+description: 크리퍼 블록 보호 + 접속 시 저항 효과
